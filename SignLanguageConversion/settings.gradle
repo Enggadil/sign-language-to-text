@@ -1,0 +1,3 @@
+rootProject.name = "kiki"
+include ':app'
+include ':openCVLibrary3415'
