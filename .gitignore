@@ -1,0 +1,40 @@
+# Android
+*.iml
+.gradle/
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.env
+venv/
+ENV/
+.ipynb_checkpoints
+*.h5
+*.tflite
+
+# Dataset (large files — download separately)
+dataset/train/
+dataset/test/
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
